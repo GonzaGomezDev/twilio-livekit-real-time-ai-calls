@@ -1,0 +1,14 @@
+# Lado LiveKit — Python 3.12. Versiones pineadas (livekit-agents 1.x).
+livekit-agents==1.2.18
+livekit-plugins-deepgram==1.2.18
+livekit-plugins-cartesia==1.2.18
+livekit-plugins-silero==1.2.18
+livekit-api==1.0.6
+# Cerebro compartido: SDK oficial de Anthropic (streaming) + Groq (opcional,
+# LLM_PROVIDER=groq -- ver shared/agent_brain.py).
+anthropic==0.75.0
+groq==1.5.0
+python-dotenv==1.0.1
+# shared/tools.py usa zoneinfo (horario del negocio); Windows no trae tzdata
+# del sistema como Linux/macOS, así que hace falta el paquete IANA.
+tzdata==2025.2

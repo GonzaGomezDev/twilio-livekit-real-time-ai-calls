@@ -1,0 +1,31 @@
+{
+  "business": {
+    "name": "GG Code",
+    "hours_open": "09:00",
+    "hours_close": "18:00",
+    "days": "lunes a viernes",
+    "timezone": "America/Argentina/Buenos_Aires"
+  },
+  "faq": [
+    {
+      "question": "¿Cuál es la dirección de la oficina?",
+      "answer": "Estamos en Avenida Corrientes 4520, piso 6, oficina B, en Ciudad Autónoma de Buenos Aires. Trabajamos también de forma remota, así que la mayoría de las reuniones son por videollamada."
+    },
+    {
+      "question": "¿Cuánto cuesta un proyecto o los servicios?",
+      "answer": "El precio depende del proyecto: un sitio web institucional arranca en dos mil dólares, una aplicación móvil en cinco mil dólares, y las horas de consultoría técnica están en ochenta dólares la hora. Para un presupuesto exacto necesitamos conocer el alcance, así que te recomiendo agendar una reunión inicial sin cargo."
+    },
+    {
+      "question": "¿Qué servicios ofrecen?",
+      "answer": "Desarrollamos sitios web, aplicaciones móviles y a medida, y ofrecemos consultoría en arquitectura de software e integración de inteligencia artificial. También damos soporte y mantenimiento continuo para proyectos ya en producción."
+    },
+    {
+      "question": "¿Cómo cancelo o reprogramo una reunión?",
+      "answer": "Podés cancelar o reprogramar una reunión hasta veinticuatro horas antes sin ningún cargo, escribiéndonos por este mismo número o por correo. Con menos de veinticuatro horas de aviso, se cobra una seña del diez por ciento de la hora de consultoría reservada."
+    },
+    {
+      "question": "¿Cómo puedo pagar?",
+      "answer": "Aceptamos transferencia bancaria, tarjeta de crédito y débito, y Mercado Pago. Los proyectos grandes se facturan en tres pagos: treinta por ciento al inicio, cuarenta por ciento a mitad de proyecto, y treinta por ciento a la entrega."
+    }
+  ]
+}

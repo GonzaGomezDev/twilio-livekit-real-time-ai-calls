@@ -1,0 +1,27 @@
+# Banco de pruebas: los dos lados de la comparación. Sin DB, sin front, sin auth.
+# Ambos servicios leen el mismo .env (secretos NO en el repo).
+#
+# Correr una infra u otra (no las dos con tráfico a la vez, ver README/Ingress):
+#   docker compose up twilio-relay
+#   docker compose up livekit-agent
+services:
+  twilio-relay:
+    build:
+      context: .
+      dockerfile: twilio-relay/Dockerfile
+    env_file: .env
+    ports:
+      - "8080:8080"   # FastAPI: POST /twiml y WebSocket /ws (exponer con ngrok).
+    volumes:
+      - ./logs:/app/logs
+      - ./recordings:/app/recordings
+
+  livekit-agent:
+    build:
+      context: .
+      dockerfile: livekit-agent/Dockerfile
+    env_file: .env
+    command: ["python", "livekit-agent/agent.py", "start"]
+    volumes:
+      - ./logs:/app/logs
+      - ./recordings:/app/recordings

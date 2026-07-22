@@ -1,0 +1,5 @@
+# Análisis acústico y agregación — Python 3.12. Solo scripts CLI, sin servicios.
+numpy==2.2.1
+soundfile==0.12.1
+webrtcvad==2.0.10
+setuptools<82  # provee pkg_resources, que webrtcvad importa. setuptools>=82 (feb 2026) lo eliminó.

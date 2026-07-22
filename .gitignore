@@ -1,0 +1,15 @@
+# Secretos y entorno
+.env
+
+# Grabaciones y logs generados (denominador común de las mediciones)
+recordings/*.wav
+recordings/*.ogg
+logs/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
